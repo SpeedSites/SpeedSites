@@ -94,9 +94,36 @@
       clip-path: polygon(16px 0, 100% 0, calc(100% - 16px) 100%, 0 100%);
     }
     .cta h2 { font-style: italic; text-transform: uppercase; color: #fde68a; letter-spacing: 0.5px; }
+    .contact-form {
+      margin: 18px auto 0;
+      max-width: 440px;
+      text-align: left;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      background: #0c0c0c;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: #f8fafc;
+      font-size: 0.95rem;
+      outline: none;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #fde047;
+    }
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder {
+      color: #78716c;
+    }
+    .form-submit-wrap {
+      text-align: center;
+    }
     .btn {
       display: inline-block;
-      margin-top: 16px;
+      margin-top: 6px;
       background: linear-gradient(90deg, #d4af37, #fde047);
       color: #090909;
       font-weight: 900;
@@ -107,6 +134,8 @@
       padding: 14px 30px;
       transform: skewX(-14deg);
       font-size: 1rem;
+      border: none;
+      cursor: pointer;
     }
     .btn span { display: inline-block; transform: skewX(14deg); }
     .cta-sub {
@@ -161,13 +190,22 @@
       <div class="price"><span>Live Portfolio</span></div>
       <h2>See a Live Example</h2>
       <p>Check out a sample 1-page site built for a local snow removal business so you can see the exact speed and quality you get for $100.</p>
-      <a class="demo-btn" href="https://speedsites.github.io/Pictou-Shovels/" target="_blank" rel="noopener"><span>View Pictou Shovels Demo →</span></a>
+      <a class="demo-btn" href="https://github.io" target="_blank" rel="noopener"><span>View Pictou Shovels Demo →</span></a>
     </div>
 
     <div class="cta">
       <h2>Get a Free Preview First</h2>
       <p style="color:#cbd5e1; margin-top:8px;">Hi, I'm <strong style="color:#fef3c7;">Jace Anderson</strong>, a local web developer based in Pictou County, NS. Send me your business name and services—I'll build a live preview before you pay a dime.</p>
-      <a class="btn" href="mailto:speedsites.web@gmail.com" onclick="navigator.clipboard.writeText('speedsites.web@gmail.com'); this.querySelector('span').innerText='Email Copied! ✓'; setTimeout(() => this.querySelector('span').innerText='Request Free Preview', 2500);"><span>Request Free Preview</span></a>
+
+      <form class="contact-form" action="https://formspree.io" method="POST">
+        <input type="text" name="business_name" placeholder="Your Business Name" required />
+        <input type="text" name="contact_info" placeholder="Your Email or Phone Number" required />
+        <textarea name="services" rows="3" placeholder="What services do you offer? (e.g., Lawn care, roofing, haircuts...)" required></textarea>
+        <div class="form-submit-wrap">
+          <button type="submit" class="btn"><span>Request Free Preview</span></button>
+        </div>
+      </form>
+
       <p class="cta-sub">No upfront payment—only pay $100 if you love your preview.</p>
       <p class="cta-email">Or email me directly at: <a href="mailto:speedsites.web@gmail.com" onclick="navigator.clipboard.writeText('speedsites.web@gmail.com'); this.innerText='Copied: speedsites.web@gmail.com ✓'; setTimeout(() => this.innerText='speedsites.web@gmail.com', 2500);">speedsites.web@gmail.com</a></p>
     </div>
