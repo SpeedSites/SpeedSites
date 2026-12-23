@@ -6,49 +6,125 @@
   <title>SpeedSites — Fast Mobile Websites</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-    body { background: #0f172a; color: #f8fafc; line-height: 1.6; padding: 24px; }
+    body {
+      background-color: #080808;
+      background-image:
+        radial-gradient(ellipse at 18% 22%, rgba(212, 175, 55, 0.14) 0%, transparent 45%),
+        radial-gradient(ellipse at 82% 68%, rgba(245, 197, 66, 0.11) 0%, transparent 48%),
+        linear-gradient(125deg, #070707 20%, #14110a 38%, #090909 42%, #1c160b 58%, #060606 62%, #171209 80%, #080808 100%);
+      background-attachment: fixed;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 24px 18px 40px;
+    }
     .container { max-width: 680px; margin: 0 auto; }
-    header { padding: 40px 0 30px; text-align: center; }
-    h1 { font-size: 2.2rem; margin-bottom: 10px; color: #38bdf8; }
-    p.subtitle { color: #94a3b8; font-size: 1.05rem; }
-    .card { background: #1e293b; border-radius: 12px; padding: 22px; margin-bottom: 16px; border: 1px solid #334155; }
-    .card h2 { font-size: 1.25rem; margin-bottom: 8px; color: #e2e8f0; }
-    .price { display: inline-block; background: #0284c7; color: #fff; font-size: 0.9rem; font-weight: 700; padding: 4px 12px; border-radius: 20px; margin-bottom: 12px; }
-    ul { margin: 12px 0 0 20px; color: #cbd5e1; }
-    li { margin-bottom: 6px; }
-    .cta { text-align: center; margin-top: 28px; padding: 26px; background: #1e293b; border-radius: 12px; border: 1px solid #334155; }
-    .btn { display: inline-block; margin-top: 14px; background: #38bdf8; color: #0f172a; font-weight: 700; text-decoration: none; padding: 14px 28px; border-radius: 8px; font-size: 1rem; }
+    header { padding: 34px 0 28px; text-align: center; }
+    .logo-wrap { display: inline-block; transform: skewX(-12deg); margin-bottom: 10px; }
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #fce38a, #d4af37, #f5c542);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      border-bottom: 3px solid #d4af37;
+      padding: 0 10px 4px;
+    }
+    p.subtitle { color: #cbd5e1; font-size: 1.02rem; max-width: 500px; margin: 0 auto; }
+    .card {
+      background: linear-gradient(145deg, rgba(22, 20, 16, 0.94), rgba(12, 12, 12, 0.97));
+      padding: 24px 22px;
+      margin-bottom: 20px;
+      border-left: 4px solid #d4af37;
+      border-top: 1px solid rgba(212, 175, 55, 0.28);
+      border-right: 1px solid rgba(212, 175, 55, 0.15);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+      clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+    }
+    .card h2 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      font-style: italic;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      color: #fef3c7;
+      letter-spacing: 0.4px;
+    }
+    .price {
+      display: inline-block;
+      background: linear-gradient(90deg, #d4af37, #f5c542);
+      color: #090909;
+      font-size: 0.88rem;
+      font-weight: 900;
+      padding: 4px 14px;
+      margin-bottom: 12px;
+      transform: skewX(-14deg);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .price span { display: inline-block; transform: skewX(14deg); }
+    ul { margin: 12px 0 0 18px; color: #e2e8f0; }
+    li { margin-bottom: 8px; }
+    li::marker { color: #d4af37; }
+    .note { color: #a8a29e; font-size: 0.88rem; }
+    .cta {
+      text-align: center;
+      margin-top: 28px;
+      padding: 28px 22px;
+      background: linear-gradient(145deg, rgba(24, 21, 15, 0.96), rgba(10, 10, 10, 0.98));
+      border-top: 2px solid #d4af37;
+      border-bottom: 2px solid #d4af37;
+      clip-path: polygon(16px 0, 100% 0, calc(100% - 16px) 100%, 0 100%);
+    }
+    .cta h2 { font-style: italic; text-transform: uppercase; color: #fde68a; letter-spacing: 0.5px; }
+    .btn {
+      display: inline-block;
+      margin-top: 16px;
+      background: linear-gradient(90deg, #d4af37, #fde047);
+      color: #090909;
+      font-weight: 900;
+      font-style: italic;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      text-decoration: none;
+      padding: 14px 30px;
+      transform: skewX(-14deg);
+      font-size: 1rem;
+    }
+    .btn span { display: inline-block; transform: skewX(14deg); }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>SpeedSites</h1>
+      <div class="logo-wrap"><h1>SpeedSites</h1></div>
       <p class="subtitle">Clean, fast-loading mobile websites for local businesses—with zero monthly hosting fees.</p>
     </header>
 
     <div class="card">
-      <span class="price">$100 CAD Flat</span>
+      <div class="price"><span>$100 CAD Flat</span></div>
       <h2>1-Page Business Website</h2>
       <p>Everything your business needs to look legit online without paying $40/month to Wix or Squarespace.</p>
       <ul>
         <li>Custom mobile-friendly design tailored to your brand</li>
         <li>One-tap Call, Email, and service list sections</li>
         <li>Free permanent hosting (no monthly fees)</li>
-        <li>Free setup with your own .ca or .com domain</li>
+        <li>Free setup with your own .ca or .com domain <span class="note">(domain purchased separately via Name.ca, GoDaddy, etc.)</span></li>
       </ul>
     </div>
 
     <div class="card">
-      <span class="price">+$40 CAD Add-On</span>
+      <div class="price"><span>+$40 CAD Add-On</span></div>
       <h2>Full Ownership & Source Code</h2>
       <p>Want 100% independent control? Get the complete unlocked website files or full account transfer upon completion.</p>
     </div>
 
     <div class="cta">
       <h2>Get a Free Preview First</h2>
-      <p style="color:#94a3b8; margin-top:6px;">Send me your business name and services—I'll build a live preview before you pay a dime.</p>
-      <a class="btn" href="mailto:jaceanderson92110@gmail.com">Request Free Preview</a>
+      <p style="color:#cbd5e1; margin-top:6px;">Send me your business name and services—I'll build a live preview before you pay a dime.</p>
+      <a class="btn" href="mailto:jaceanderson92110@gmail.com"><span>Request Free Preview</span></a>
     </div>
   </div>
 </body>
