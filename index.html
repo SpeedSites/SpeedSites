@@ -69,6 +69,21 @@
     li { margin-bottom: 8px; }
     li::marker { color: #d4af37; }
     .note { color: #a8a29e; font-size: 0.88rem; }
+    .demo-btn {
+      display: inline-block;
+      margin-top: 14px;
+      border: 2px solid #d4af37;
+      color: #fde68a;
+      font-weight: 800;
+      font-style: italic;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      padding: 10px 22px;
+      transform: skewX(-14deg);
+      font-size: 0.92rem;
+    }
+    .demo-btn span { display: inline-block; transform: skewX(14deg); }
     .cta {
       text-align: center;
       margin-top: 28px;
@@ -94,6 +109,23 @@
       font-size: 1rem;
     }
     .btn span { display: inline-block; transform: skewX(14deg); }
+    .cta-sub {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: #a8a29e;
+    }
+    .cta-email {
+      margin-top: 4px;
+      font-size: 0.95rem;
+      color: #e2e8f0;
+    }
+    .cta-email strong { color: #fde68a; user-select: all; }
+    footer {
+      text-align: center;
+      margin-top: 26px;
+      font-size: 0.85rem;
+      color: #78716c;
+    }
   </style>
 </head>
 <body>
@@ -121,11 +153,24 @@
       <p>Want 100% independent control? Get the complete unlocked website files or full account transfer upon completion.</p>
     </div>
 
+    <div class="card">
+      <div class="price"><span>Live Portfolio</span></div>
+      <h2>See a Live Example</h2>
+      <p>Check out a sample 1-page site built for a local snow removal business so you can see the exact speed and quality you get for $100.</p>
+      <a class="demo-btn" href="https://github.io" target="_blank" rel="noopener"><span>View Pictou Shovels Demo →</span></a>
+    </div>
+
     <div class="cta">
       <h2>Get a Free Preview First</h2>
-      <p style="color:#cbd5e1; margin-top:6px;">Send me your business name and services—I'll build a live preview before you pay a dime.</p>
+      <p style="color:#cbd5e1; margin-top:8px;">Hi, I'm <strong style="color:#fef3c7;">Jace Anderson</strong>, a local web developer based in Pictou County, NS. Send me your business name and services—I'll build a live preview before you pay a dime.</p>
       <a class="btn" href="mailto:speedsites.web@gmail.com"><span>Request Free Preview</span></a>
+      <p class="cta-sub">No upfront payment—only pay $100 if you love your preview.</p>
+      <p class="cta-email">Or email me directly at: <strong>speedsites.web@gmail.com</strong></p>
     </div>
+
+    <footer>
+      Built locally in Pictou County, Nova Scotia • SpeedSites
+    </footer>
   </div>
 </body>
 </html>
